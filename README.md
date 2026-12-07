@@ -36,4 +36,4 @@ TypeScript · Next.js · PostgreSQL · Prisma · Playwright · RabbitMQ · Claud
 
 ## Contact
 
-[LinkedIn (https://linkedin.com/in/lucasrios-bae)] · lucas.hebert2@gmail.com
+[LinkedIn](https://linkedin.com/in/lucasrios-bae) · lucas.hebert2@gmail.com
