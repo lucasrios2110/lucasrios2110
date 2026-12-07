@@ -1,6 +1,6 @@
 # Hi there, I'm Lucas
 
-**Tech Product Manager | Internal Platforms, AI & Business Process Automation**.   
+**Tech Product Manager | Internal Platforms, AI & Business Process Automation**   
 SAMY Alliance
 
 I build internal products that replace spreadsheets and manual handovers,
