@@ -19,8 +19,6 @@ and I stay with them from the first user interview to the production release.
 
 **Previously:** owned seven social media data products (relevance scoring,
 benchmarking, competitor analysis, sentiment) used by client and regional teams.
-Moved them to automated pipelines on BigQuery and Looker, so teams now pull most
-of their reporting themselves.
 
 ## How I work
 
